@@ -1,0 +1,39 @@
+#	Base Name	Description	Use in Next Steps
+1	Classic Hand-Tossed	Soft traditional crust, balanced texture	Works with any sauce or cheese
+2	Thin Crust	Crispy, light crust for a crunchy bite	Great for veggie or BBQ lovers
+3	Cheese Burst	Filled with molten cheese inside	Perfect for cheese lovers
+4	Whole Wheat Crust	Healthier option made with wheat flour	Combine with veggie toppings
+5	Stuffed Crust	Cheese and herbs stuffed into the crust edge	Popular for premium pizzas
+🍅 Step 2: “Choose Your Sauce” (5 Options)
+#	Sauce Name	Description
+1	Classic Tomato	Tangy base made from fresh tomatoes
+2	Pesto Sauce	Basil, garlic, and olive oil blend
+3	BBQ Sauce	Sweet & smoky flavor for BBQ pizzas
+4	White Garlic Sauce	Creamy and rich, good for chicken/veg
+5	Spicy Arrabbiata	Hot Italian-style sauce for spice lovers
+🧀 Step 3: “Choose Cheese Type”
+#	Cheese Name	Description
+1	Mozzarella	Classic stretchy pizza cheese
+2	Cheddar	Sharp and tangy
+3	Parmesan	Strong, nutty flavor
+4	Provolone	Smooth & creamy taste
+5	Mixed Cheese Blend	Combination of mozzarella and cheddar
+🥦 Step 4: “Choose Veggies”
+
+You can let users pick multiple options.
+
+#	Veggie	Description
+1	Mushrooms	Savory and soft
+2	Olives	Adds salty flavor
+3	Capsicum	Fresh and crunchy
+4	Sweet Corn	Sweet contrast
+5	Onions	Mild spice and aroma
+6	Jalapeños	Adds heat
+7	Baby Spinach	Healthy & green
+🍗 Step 5: “Add Meat (Optional)”
+#	Meat	Description
+1	Chicken Tikka	Spicy Pakistani favorite
+2	BBQ Chicken	Smoky and tender
+3	Pepperoni	Classic topping
+4	Sausage	Savory and filling
+5	Minced Beef	Rich meaty flavor
